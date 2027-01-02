@@ -286,3 +286,48 @@ main .fields{font-size:.88rem;column-gap:10px}
 @media(max-width:700px){.focus,.contacts{grid-template-columns:1fr}}
 .chips.main-areas span{background:var(--navy);border-color:var(--navy);color:var(--white);font-size:.9rem;padding:6px 18px}.focus .chips{margin-bottom:18px}
 .contacts .card{display:block;cursor:pointer;border:1px solid #b9d3ee;transition:transform .2s,border-color .2s}.contacts .card:hover,.contacts .card:focus-visible{transform:translateY(-3px);border-color:var(--navy)}.contacts .go{color:var(--navy);font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.pub details h3{font-size:1.25rem;margin:16px 0 2px}.pub details[open]{margin-bottom:12px}
+
+/* Visual detail panels */
+.visual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}
+.vbox{grid-column:span 2;border:1px solid #cfe1f5;border-radius:16px;padding:18px 20px;background:#fff}
+.vbox.half,.vbox.take,.vbox.caution{grid-column:span 1}
+.pub .vbox h3{font-family:"DM Sans",sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#3f6f9f;margin:0 0 12px}
+.pub .vbox p{margin:0}
+.vbox.question{background:var(--navy);border-color:var(--navy)}
+.pub .vbox.question p,.pub .vbox.question h3{color:#fff}
+.pub .vbox.question p{font-family:"Cormorant Garamond",serif;font-size:1.5rem;line-height:1.35}
+.vbox.take{background:#e3effb;border-left:5px solid var(--navy)}
+.vbox.caution{background:#f6f9fd;border-style:dashed}
+.flow{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.flow li{position:relative;background:#eaf2fc;border-radius:12px;padding:14px 10px;text-align:center}
+.flow li+li::before{content:"\2192";position:absolute;left:-18px;top:50%;transform:translateY(-50%);color:var(--navy)}
+.flow b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-weight:600;color:var(--navy);line-height:1.2}
+.flow span{font-size:.78rem;line-height:1.4;display:block}
+.bar-row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) auto;gap:12px;align-items:center;margin:9px 0;font-size:.82rem;line-height:1.4}
+.half .bar-row{grid-template-columns:minmax(0,1fr) auto}
+.half .bar-row i{grid-column:1/-1;grid-row:2}
+.bar-row i{display:block;height:11px;border-radius:9px;background:#e3eefa;overflow:hidden}
+.bar-row em{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#4a7fb8,var(--navy))}
+.bar-row b{color:var(--navy);font-weight:500;white-space:nowrap;text-align:right}
+.pub .vbox .note{font-size:.76rem;margin-top:10px}
+.trio-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.trio-cards>div{border-top:4px solid var(--navy);background:#eaf2fc;border-radius:10px;padding:14px}
+.trio-cards b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.3rem;color:var(--navy);line-height:1.2;margin-bottom:6px}
+.pub .trio-cards p{font-size:.85rem;line-height:1.55}
+@media(max-width:700px){.vbox{padding:14px}.vbox.half,.vbox.take,.vbox.caution{grid-column:span 2}.flow{grid-template-columns:1fr 1fr;gap:10px}.flow li+li::before{content:none}.trio-cards{grid-template-columns:1fr}.bar-row,.half .bar-row{grid-template-columns:minmax(0,1fr) auto}.bar-row i{grid-column:1/-1;grid-row:2}}
+@media(min-width:701px){.vbox.wide .bar-row{grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) 104px}}
+
+/* Wider inner pages and bulleted detail boxes */
+@media(min-width:1001px){body.inner main{max-width:1320px;padding-left:40px;padding-right:40px}}
+.vbox ul{margin:0;padding-left:18px}
+.vbox li{margin:5px 0;font-size:.92rem;line-height:1.65}
+.vbox li::marker{color:var(--navy)}
+
+/* Charts grouped inside Key findings */
+.subgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.subgrid .vbox{background:#f4f9ff;border:0;padding:14px 16px}
+.pub .subgrid .vbox h3{color:var(--navy);letter-spacing:.1em}
+.flow+ul,.subgrid+ul{margin-top:14px}
+@media(max-width:700px){.subgrid .vbox.half{grid-column:span 2}}
+@media(min-width:701px){.subgrid .vbox.half .bar-row{grid-template-columns:minmax(0,1fr) auto}}
