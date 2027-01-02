@@ -45,5 +45,5 @@ if ("IntersectionObserver" in window) {
 
 document.querySelectorAll(".filters button").forEach(b => b.onclick = () => {
   document.querySelectorAll(".filters button").forEach(x => x.setAttribute("aria-pressed", x === b));
-  document.querySelectorAll(".row").forEach(r => r.hidden = b.dataset.f !== "all" && r.dataset.type !== b.dataset.f);
+  document.querySelectorAll(".pub").forEach(r => r.hidden = b.dataset.f !== "all" && r.dataset.type !== b.dataset.f);
 });
